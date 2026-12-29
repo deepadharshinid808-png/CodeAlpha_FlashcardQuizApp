@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindSpark - Flashcard Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div>
+      <h1>💧 MindSpark</h1>
+      <p>Learn smart. Remember more.</p>
+    </div>
+    <span class="tagline">FLASHCARD QUIZ APP</span>
+  </header>
+
+  <main class="container">
+
+    <section class="dashboard">
+      <div class="stat">
+        <span>Total Cards</span>
+        <h2 id="totalCards">0</h2>
+      </div>
+      <div class="stat">
+        <span>XP Points</span>
+        <h2 id="xpPoints">0</h2>
+      </div>
+      <div class="stat">
+        <span>Achievements</span>
+        <h2 id="achievementCount">0</h2>
+      </div>
+      <div class="stat">
+        <span>Study Streak 🔥</span>
+        <h2 id="studyStreak">0</h2>
+      </div>
+    </section>
+
+    <section class="flashcard-section">
+      <div class="section-heading">
+        <div>
+          <h2>My Flashcards</h2>
+          <p>Test your knowledge and grow every day.</p>
+        </div>
+        <span id="cardNumber">Card 1</span>
+      </div>
+
+      <div class="flashcard" id="flashcard">
+        <span class="card-label" id="cardLabel">QUESTION</span>
+        <h3 id="cardTopic">General Knowledge</h3>
+        <p id="cardContent">Loading question...</p>
+        <button id="showAnswerBtn" class="show-btn">
+          Show Answer
+        </button>
+      </div>
+
+      <div class="confidence">
+        <h3>How well did you know it?</h3>
+        <div class="confidence-buttons">
+          <button id="knowBtn" class="know-btn">😊 Know</button>
+          <button id="almostBtn" class="almost-btn">🤔 Almost</button>
+          <button id="practiceBtn" class="practice-btn">📚 Practice</button>
+        </div>
+      </div>
+
+      <div class="navigation">
+        <button id="prevBtn">← Previous</button>
+        <button id="shuffleBtn">🔀 Shuffle</button>
+        <button id="nextBtn">Next →</button>
+      </div>
+    </section>
+
+    <section class="manage-section">
+      <h2>Manage Flashcards</h2>
+      <p>Create your own questions and answers.</p>
+
+      <label for="questionInput">Question</label>
+      <textarea id="questionInput" placeholder="Enter your question"></textarea>
+
+      <label for="answerInput">Answer</label>
+      <textarea id="answerInput" placeholder="Enter your answer"></textarea>
+
+      <label for="topicInput">Topic</label>
+      <input id="topicInput" type="text" placeholder="Example: Science">
+
+      <div class="manage-buttons">
+        <button id="addBtn">＋ Add Card</button>
+        <button id="editBtn">✏️ Update Card</button>
+        <button id="deleteBtn">🗑 Delete Card</button>
+      </div>
+      <p id="formMessage" aria-live="polite"></p>
+    </section>
+
+    <section class="bottom-grid">
+      <div class="info-section">
+        <h2>🏆 Achievements</h2>
+        <ul id="achievementList"></ul>
+      </div>
+
+      <div class="info-section">
+        <h2>📌 Weak Topics</h2>
+        <ul id="weakTopicList"></ul>
+      </div>
+    </section>
+
+    <section class="progress-section">
+      <h2>Learning Progress</h2>
+      <p id="progressText">0% completed</p>
+      <div class="progress-track">
+        <div id="progressFill"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Made with 💗 | MindSpark Flashcard Quiz App</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

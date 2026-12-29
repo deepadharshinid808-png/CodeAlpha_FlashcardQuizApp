@@ -1,0 +1,351 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root {
+  --aqua: #35DDEB;
+  --sand: #E8D5B5;
+  --raspberry: #C2185B;
+  --text: #333333;
+  --white: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--sand);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.header {
+  background: var(--aqua);
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 30px;
+}
+
+.header p {
+  font-size: 14px;
+}
+
+.tagline {
+  background: var(--white);
+  color: var(--raspberry);
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.stat {
+  background: var(--white);
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+  border-bottom: 5px solid var(--raspberry);
+}
+
+.stat span {
+  font-size: 14px;
+}
+
+.stat h2 {
+  font-size: 28px;
+  color: var(--raspberry);
+}
+
+.flashcard-section,
+.manage-section,
+.info-section,
+.progress-section {
+  background: var(--white);
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-heading h2,
+.manage-section h2 {
+  color: var(--raspberry);
+}
+
+#cardNumber {
+  background: var(--sand);
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.flashcard {
+  background: var(--aqua);
+  min-height: 250px;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-label {
+  background: var(--white);
+  color: var(--raspberry);
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.flashcard h3 {
+  margin: 15px 0;
+}
+
+.flashcard p {
+  font-size: 20px;
+  font-weight: bold;
+  max-width: 700px;
+  overflow-wrap: anywhere;
+}
+
+button {
+  border: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--raspberry);
+  outline-offset: 3px;
+}
+
+.show-btn {
+  background: var(--raspberry);
+  color: var(--white);
+  margin-top: 20px;
+}
+
+.confidence {
+  background: var(--sand);
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.confidence-buttons,
+.navigation,
+.manage-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.know-btn {
+  background: var(--aqua);
+  color: var(--text);
+}
+
+.almost-btn {
+  background: var(--raspberry);
+  color: var(--white);
+}
+
+.practice-btn {
+  background: var(--white);
+  color: var(--raspberry);
+  border: 2px solid var(--raspberry);
+}
+
+.navigation button {
+  background: var(--raspberry);
+  color: var(--white);
+}
+
+.manage-section label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.manage-section input,
+.manage-section textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--sand);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.manage-section textarea {
+  min-height: 75px;
+  resize: vertical;
+}
+
+#addBtn {
+  background: var(--aqua);
+  color: var(--text);
+}
+
+#editBtn {
+  background: var(--raspberry);
+  color: var(--white);
+}
+
+#deleteBtn {
+  background: var(--sand);
+  color: var(--text);
+}
+
+#formMessage {
+  margin-top: 12px;
+  font-weight: bold;
+  color: var(--raspberry);
+}
+
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.info-section h2 {
+  color: var(--raspberry);
+  margin-bottom: 12px;
+}
+
+.info-section ul {
+  padding-left: 20px;
+}
+
+.info-section li {
+  margin: 8px 0;
+}
+
+.progress-section h2 {
+  color: var(--raspberry);
+}
+
+#progressText {
+  margin: 10px 0;
+}
+
+.progress-track {
+  width: 100%;
+  height: 15px;
+  background: var(--sand);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+#progressFill {
+  width: 0%;
+  height: 100%;
+  background: var(--aqua);
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--raspberry);
+  color: var(--white);
+}
+
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .dashboard {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bottom-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .confidence-buttons button,
+  .navigation button {
+    flex: 1 1 100%;
+  }
+
+  .flashcard-section,
+  .manage-section,
+  .info-section,
+  .progress-section {
+    padding: 18px;
+  }
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+}
+
+header h1,
+h2,
+h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+button {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+}
+
+#cardContent {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600;
+}
